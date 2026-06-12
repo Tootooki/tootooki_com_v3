@@ -8,57 +8,61 @@
 </head>
 <body>
 
-    <!-- Cockpit viewport background -->
-    <div class="cockpit-view">
-        <div class="bio-node-1"></div>
-        <div class="bio-node-2"></div>
-        <div class="hull-grid"></div>
+    <!-- Blacklight UV glow background -->
+    <div class="blacklight-bg">
+        <div class="uv-glow-1"></div>
+        <div class="uv-glow-2"></div>
+        <div class="uv-glow-3"></div>
+        <div class="uv-glow-4"></div>
+        <div class="uv-grid"></div>
     </div>
 
-    <!-- Interactive Alien Node Custom Cursor -->
+    <!-- Custom Cursor -->
     <div class="custom-cursor" id="customCursor"></div>
     <div class="custom-cursor-dot" id="customCursorDot"></div>
 
-    <!-- Navigation Header Capsule -->
-    <header class="capsule-panel">
+    <!-- Navigation Header -->
+    <header class="glass-panel neon-purple">
         <div class="logo-wrapper" onclick="scrollToElement('hero')">
-            <!-- SVG Alien Biomechanical Glyph Logo -->
-            <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="24" cy="24" r="16" stroke="url(#alien-grad)" stroke-width="3" stroke-dasharray="12 4"/>
-                <path d="M24 12V36M12 24H36" stroke="url(#alien-grad)" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="24" cy="24" r="6" fill="#39ff14"/>
+            <!-- Custom Multi-Color Neon Loop SVG Logo -->
+            <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 35px; height: 35px;">
+                <path d="M16 16C11.58 16 8 19.58 8 24C8 28.42 11.58 32 16 32C19.22 32 21.96 30.1 23.2 27.35C23.6 26.47 24.4 26.47 24.8 27.35C26.04 30.1 28.78 32 32 32C36.42 32 40 28.42 40 24C40 19.58 36.42 16 32 16C28.78 16 26.04 17.9 24.8 20.65C24.4 21.53 23.6 21.53 23.2 20.65C21.96 17.9 19.22 16 16 16Z" stroke="url(#spectrum-grad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
                 <defs>
-                    <linearGradient id="alien-grad" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                        <stop stop-color="#00f5d4"/>
-                        <stop offset="1" stop-color="#39ff14"/>
+                    <linearGradient id="spectrum-grad" x1="8" y1="16" x2="40" y2="32" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#ff007f"/>
+                        <stop offset="20%" stop-color="#9900ff"/>
+                        <stop offset="40%" stop-color="#00f0ff"/>
+                        <stop offset="60%" stop-color="#00ff66"/>
+                        <stop offset="80%" stop-color="#ffea00"/>
+                        <stop offset="100%" stop-color="#ff003c"/>
                     </linearGradient>
                 </defs>
             </svg>
-            <div class="logo-text">TOOTOOKI</div>
+            <div class="logo-text">Tootooki</div>
         </div>
         <nav>
             <ul>
-                <li><a href="#hub" onclick="switchHubTab('direct-hire')">HIRE</a></li>
-                <li><a href="#hub" onclick="switchHubTab('ai-matcher')">APPS</a></li>
-                <li><a href="#hub" onclick="switchHubTab('agency')">SERVICE</a></li>
+                <li><a href="#hub" onclick="switchHubTab('direct-hire')">Hire</a></li>
+                <li><a href="#hub" onclick="switchHubTab('ai-matcher')">Apps</a></li>
+                <li><a href="#hub" onclick="switchHubTab('agency')">Service</a></li>
             </ul>
         </nav>
-        <button class="nav-cta">LAUNCH PORTAL</button>
+        <button class="nav-cta">Launch Portal</button>
     </header>
 
     <!-- Hero Section -->
     <section class="hero-section" id="hero">
-        <div class="hero-tag">THE ALIEN HIRING PLATFORM</div>
-        <h1 class="hero-title">Hire Global Remote Talent. <span style="display:block;">Starting From $2/Hour.</span></h1>
+        <div class="hero-tag">THE NEON DIRECT HIRING NETWORK</div>
+        <h1 class="hero-title">Hire Global Remote Talent. <span style="display:block;">Starting From <span>$2/Hour.</span></span></h1>
         <p class="hero-subtitle">Cut out the Upwork & Fiverr middleman fees. Find top-tier virtual staff, developers, and creatives in India and the Philippines. Pay them directly with zero platform commissions.</p>
         <div class="hero-ctas">
-            <button class="btn-primary" onclick="scrollToElement('hub')">EXPLORE HUB</button>
-            <button class="btn-secondary" onclick="scrollToElement('pricing')">PRICING</button>
+            <button class="btn-primary" onclick="scrollToElement('hub')">Explore Hub</button>
+            <button class="btn-secondary" onclick="scrollToElement('pricing')">View Pricing</button>
         </div>
 
-        <!-- 3D Spaceship Instrument Console Mockup -->
+        <!-- 3D Dashboard Mockup in Hero -->
         <div class="hero-mockup-wrapper">
-            <div class="hero-mockup capsule-panel">
+            <div class="hero-mockup glass-panel neon-blue">
                 <div class="mockup-header">
                     <div class="mockup-dots">
                         <div class="mockup-dot"></div>
@@ -67,7 +71,7 @@
                     </div>
                     <div class="mockup-search">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                        <span>Scan global bio-signature data...</span>
+                        <span>Search global remote database...</span>
                     </div>
                     <div class="mockup-badge">TOOTOOKI OS v3.0</div>
                 </div>
@@ -87,13 +91,10 @@
                         </div>
                     </div>
                     <div class="mockup-content">
-                        <!-- Hologram Ring Icon -->
-                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#alien-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 15px rgba(0, 245, 212, 0.4));">
-                            <circle cx="12" cy="12" r="10"/>
-                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-                            <path d="M2 12h20"/>
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="url(#spectrum-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 0 15px rgba(0, 240, 255, 0.4));">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
                         </svg>
-                        <h3 style="font-family: var(--font-heading); font-weight: 700; margin-top: 10px;">Direct Sourcing from emerging talent nodes</h3>
+                        <h3 style="font-family: var(--font-heading); font-weight: 700; margin-top: 10px;">Connect directly with 150k+ remote professionals</h3>
                         <p style="color: var(--text-secondary); font-size: 13.5px; max-width: 450px; font-weight: 300;">Toggle our Interactive Hub below to browse candidates, test our AI recruiter, or order full-service recruitment agency campaigns.</p>
                     </div>
                 </div>
@@ -108,7 +109,7 @@
             <p class="section-desc">Choose the hiring path that matches your speed and budget. Navigate the tabs below to see live previews of our capabilities.</p>
         </div>
 
-        <!-- Tab Bar Capsule -->
+        <!-- Tab Bar -->
         <div class="switcher-tabs">
             <button class="switcher-tab active" data-tab="direct-hire">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
@@ -131,7 +132,7 @@
             <div class="tab-panel active" id="direct-hire">
                 <div class="direct-hire-grid">
                     <!-- Filters Sidebar -->
-                    <div class="directory-filters capsule-panel">
+                    <div class="directory-filters glass-panel neon-blue">
                         <div class="filter-group">
                             <label>Search Skills</label>
                             <div class="search-input-wrapper">
@@ -156,7 +157,7 @@
                                 <option value="high">$10+ / hr</option>
                             </select>
                         </div>
-                        <button class="btn-primary" style="padding: 12px; font-size: 13px;" onclick="resetFilters()">RESET FILTERS</button>
+                        <button class="profile-action-btn" style="padding: 12px; font-size: 13px; margin-top: 10px;" onclick="resetFilters()">Reset Filters</button>
                     </div>
 
                     <!-- Profiles Showcase -->
@@ -174,21 +175,21 @@
                         <p>Tell our AI agent exactly what you need in plain English. Within seconds, it scans through thousands of global profiles, parses portfolio links, verifies skill badges, and lists the top matches.</p>
                         <div class="ai-feature-list">
                             <div class="ai-feature">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <span>No keyword matching. True semantic search.</span>
                             </div>
                             <div class="ai-feature">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <span>Autopilot portfolio & GitHub validation.</span>
                             </div>
                             <div class="ai-feature">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 <span>Ranks candidates by verified response times.</span>
                             </div>
                         </div>
                     </div>
                     <!-- Terminal UI Simulation -->
-                    <div class="ai-terminal capsule-panel">
+                    <div class="ai-terminal glass-panel neon-pink">
                         <div class="terminal-header">
                             <div class="terminal-title">TOOTOOKI AI AGENT DEPLOYED</div>
                             <div class="mockup-dots">
@@ -206,57 +207,60 @@
             <!-- Panel 3: Agency Services -->
             <div class="tab-panel" id="agency">
                 <div class="agency-panel">
-                    <div class="agency-card capsule-panel">
-                        <div class="agency-card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--alien-teal)" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg>
+                    <!-- Neon Red Card -->
+                    <div class="agency-card glass-panel neon-red">
+                        <div class="agency-card-icon" style="background: rgba(255, 0, 60, 0.05); border-color: rgba(255, 0, 60, 0.3);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--neon-red)" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg>
                         </div>
                         <h3>Concierge Recruitment</h3>
                         <p>We do the searching for you. Provide your requirements, and our HR experts will handpick, screen, and interview three perfect candidates in 48 hours.</p>
                         <div class="agency-features">
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-red)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Custom pre-employment tests
                             </div>
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-red)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Video interview recordings
                             </div>
                         </div>
                         <button class="profile-action-btn">Book Campaign</button>
                     </div>
 
-                    <div class="agency-card capsule-panel">
-                        <div class="agency-card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--alien-teal)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <!-- Neon Blue Card -->
+                    <div class="agency-card glass-panel neon-blue">
+                        <div class="agency-card-icon" style="background: rgba(0, 240, 255, 0.05); border-color: rgba(0, 240, 255, 0.3);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--neon-blue)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                         </div>
-                        <h3>Managed Onboarding & Payroll</h3>
+                        <h3>Managed Onboarding</h3>
                         <p>Worry about local laws and payroll setup? We act as the Employer of Record (EOR), handling contracts, onboarding, compliance, and local tax processing.</p>
                         <div class="agency-features">
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-blue)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Compliant local contracts
                             </div>
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-blue)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Localized health benefit options
                             </div>
                         </div>
                         <button class="profile-action-btn">Learn More</button>
                     </div>
 
-                    <div class="agency-card capsule-panel">
-                        <div class="agency-card-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--alien-teal)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <!-- Neon Green Card -->
+                    <div class="agency-card glass-panel neon-green">
+                        <div class="agency-card-icon" style="background: rgba(0, 255, 102, 0.05); border-color: rgba(0, 255, 102, 0.3);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
                         </div>
                         <h3>Dedicated Oversight</h3>
                         <p>Ensure productivity with daily monitoring, activity reports, and a dedicated platform coordinator who acts as a bridge between you and your remote worker.</p>
                         <div class="agency-features">
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Time-tracking integrations
                             </div>
                             <div class="agency-feature-item">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--alien-lime)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                 Quarterly review facilitation
                             </div>
                         </div>
@@ -268,7 +272,7 @@
         </div>
     </section>
 
-    <!-- 3D Interactive Card Showcase -->
+    <!-- 3D Interactive Card Showcase (Remaining Neon Spectrum: Pink, Purple, Orange) -->
     <section class="showcase-section" id="showcase">
         <div class="section-header">
             <h2 class="section-title">Built Different from Day One.</h2>
@@ -276,10 +280,10 @@
         </div>
         
         <div class="showcase-cards-container">
-            <!-- 3D Tilt Card 1 -->
-            <div class="tilt-card" data-tilt>
+            <!-- 3D Tilt Card 1 (Neon Pink) -->
+            <div class="tilt-card neon-pink" data-tilt>
                 <div class="tilt-card-header">
-                    <span class="tilt-badge">Financial Freedom</span>
+                    <span class="tilt-badge" style="color: var(--neon-pink); border-color: rgba(255, 0, 127, 0.3);">Financial Freedom</span>
                 </div>
                 <div class="tilt-card-body">
                     <h3>0% Wage Markup</h3>
@@ -287,14 +291,14 @@
                 </div>
                 <div class="tilt-card-footer">
                     <span style="font-size: 13px; font-weight: 600;">Explore savings calculator</span>
-                    <span class="tilt-arrow">&rarr;</span>
+                    <span class="tilt-arrow" style="color: var(--neon-pink);">&rarr;</span>
                 </div>
             </div>
 
-            <!-- 3D Tilt Card 2 -->
-            <div class="tilt-card" data-tilt>
+            <!-- 3D Tilt Card 2 (Neon Purple) -->
+            <div class="tilt-card neon-purple" data-tilt>
                 <div class="tilt-card-header">
-                    <span class="tilt-badge">Global Sourcing</span>
+                    <span class="tilt-badge" style="color: var(--neon-purple); border-color: rgba(153, 0, 255, 0.3);">Global Sourcing</span>
                 </div>
                 <div class="tilt-card-body">
                     <h3>Worldwide Talent Pool</h3>
@@ -302,14 +306,14 @@
                 </div>
                 <div class="tilt-card-footer">
                     <span style="font-size: 13px; font-weight: 600;">Browse global map</span>
-                    <span class="tilt-arrow">&rarr;</span>
+                    <span class="tilt-arrow" style="color: var(--neon-purple);">&rarr;</span>
                 </div>
             </div>
 
-            <!-- 3D Tilt Card 3 -->
-            <div class="tilt-card" data-tilt>
+            <!-- 3D Tilt Card 3 (Neon Orange) -->
+            <div class="tilt-card neon-orange" data-tilt>
                 <div class="tilt-card-header">
-                    <span class="tilt-badge">AI Integration</span>
+                    <span class="tilt-badge" style="color: var(--neon-orange); border-color: rgba(255, 107, 0, 0.3);">AI Integration</span>
                 </div>
                 <div class="tilt-card-body">
                     <h3>AI Screening & Badges</h3>
@@ -317,7 +321,7 @@
                 </div>
                 <div class="tilt-card-footer">
                     <span style="font-size: 13px; font-weight: 600;">See AI verification tech</span>
-                    <span class="tilt-arrow">&rarr;</span>
+                    <span class="tilt-arrow" style="color: var(--neon-orange);">&rarr;</span>
                 </div>
             </div>
         </div>
@@ -331,56 +335,56 @@
         </div>
 
         <div class="pricing-grid">
-            <!-- Card 1: Workers -->
-            <div class="pricing-card capsule-panel">
+            <!-- Card 1: Workers (Neon Green) -->
+            <div class="pricing-card glass-panel neon-green">
                 <h3 class="pricing-title">For Global Workers</h3>
                 <div class="pricing-cost">Free<span> forever</span></div>
                 <div class="pricing-features">
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         Create a premium remote profile
                     </div>
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         Get 100% of your salary directly
                     </div>
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-green)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         Access to free skill verification
                     </div>
                 </div>
                 <button class="profile-action-btn" style="background: rgba(255,255,255,0.03);">Register Profile</button>
             </div>
 
-            <!-- Card 2: Employers -->
-            <div class="pricing-card capsule-panel premium">
+            <!-- Card 2: Employers (Neon Pink) -->
+            <div class="pricing-card glass-panel premium">
                 <h3 class="pricing-title">For Employers</h3>
                 <div class="pricing-cost">Free<span> always</span></div>
                 <div class="pricing-features">
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-pink)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         Contact unlimited candidates directly
                     </div>
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-pink)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         Unlimited job board postings
                     </div>
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-pink)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         AI Search & Screening tools included
                     </div>
                     <div class="pricing-feature">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--neon-pink)" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                         No wage markups or hidden fees
                     </div>
                 </div>
-                <button class="btn-primary" style="width: 100%; border-radius: 100px; font-size: 14px;">Start Hiring Free</button>
+                <button class="btn-primary" style="width: 100%; border-radius: 8px; font-size: 14px;">Start Hiring Free</button>
             </div>
         </div>
 
-        <!-- Donation FAQ Block -->
-        <div style="max-width: 600px; margin: 60px auto 0 auto; padding: 30px; border-radius: 35px; background: rgba(0, 245, 212, 0.02); border: 1.5px solid var(--border-color); text-align: left;" class="capsule-panel">
-            <h3 style="font-family: var(--font-heading); font-size: 18px; font-weight: 700; margin-bottom: 10px; color: var(--alien-teal); display: flex; align-items: center; gap: 8px;">
+        <!-- Donation FAQ Block (Neon Yellow) -->
+        <div style="max-width: 600px; margin: 60px auto 0 auto; padding: 30px; text-align: left;" class="glass-panel neon-yellow">
+            <h3 style="font-family: var(--font-heading); font-size: 18px; font-weight: 700; margin-bottom: 10px; color: var(--neon-yellow); display: flex; align-items: center; gap: 8px;">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
                 How do we make money?
             </h3>
@@ -395,15 +399,13 @@
         <div class="footer-container">
             <div class="footer-logo-desc">
                 <div class="logo-wrapper">
-                    <!-- SVG Alien logo -->
+                    <!-- SVG logo loop -->
                     <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="24" cy="24" r="16" stroke="url(#alien-grad)" stroke-width="3" stroke-dasharray="12 4"/>
-                        <path d="M24 12V36M12 24H36" stroke="url(#alien-grad)" stroke-width="2" stroke-linecap="round"/>
-                        <circle cx="24" cy="24" r="6" fill="#39ff14"/>
+                        <path d="M16 16C11.58 16 8 19.58 8 24C8 28.42 11.58 32 16 32C19.22 32 21.96 30.1 23.2 27.35C23.6 26.47 24.4 26.47 24.8 27.35C26.04 30.1 28.78 32 32 32C36.42 32 40 28.42 40 24C40 19.58 36.42 16 32 16C28.78 16 26.04 17.9 24.8 20.65C24.4 21.53 23.6 21.53 23.2 20.65C21.96 17.9 19.22 16 16 16Z" stroke="url(#spectrum-grad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
-                    <div class="logo-text">TOOTOOKI</div>
+                    <div class="logo-text">Tootooki</div>
                 </div>
-                <p style="margin-top: 15px;">Connecting US startups directly with high-value remote workers on Tootooki. Powered by smart AI screening.</p>
+                <p>Connecting US startups directly with high-value remote workers on Tootooki. Powered by smart AI screening.</p>
             </div>
             <div class="footer-links">
                 <h4>Platform</h4>

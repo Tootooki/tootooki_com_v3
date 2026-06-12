@@ -127,7 +127,9 @@ const renderProfiles = (filteredCandidates) => {
 
     filteredCandidates.forEach(candidate => {
         const card = document.createElement('div');
-        card.className = 'profile-card capsule-panel';
+        const neonColors = ['neon-red', 'neon-orange', 'neon-yellow', 'neon-green', 'neon-blue', 'neon-purple', 'neon-pink'];
+        const neonClass = neonColors[candidates.indexOf(candidate) % neonColors.length];
+        card.className = `profile-card glass-panel ${neonClass}`;
         card.innerHTML = `
             <div class="profile-header">
                 <img src="${candidate.avatar}" alt="${candidate.name}" class="profile-avatar">
@@ -244,7 +246,7 @@ const triggerAIChatSimulation = () => {
 
 // --- 3D TILT EFFECT & INTERACTIVE GLASS GLARE LOGIC ---
 const setupGlareElements = () => {
-    const panelsAndCards = document.querySelectorAll('.capsule-panel, .tilt-card');
+    const panelsAndCards = document.querySelectorAll('.glass-panel, .tilt-card');
     
     panelsAndCards.forEach(element => {
         element.addEventListener('mousemove', (e) => {
